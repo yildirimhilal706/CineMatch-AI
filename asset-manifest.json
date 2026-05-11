@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/CineMatch-AI/static/css/main.e6c13ad2.css",
+    "main.js": "/CineMatch-AI/static/js/main.d5626552.js",
+    "static/js/453.1deffb67.chunk.js": "/CineMatch-AI/static/js/453.1deffb67.chunk.js",
+    "index.html": "/CineMatch-AI/index.html",
+    "main.e6c13ad2.css.map": "/CineMatch-AI/static/css/main.e6c13ad2.css.map",
+    "main.d5626552.js.map": "/CineMatch-AI/static/js/main.d5626552.js.map",
+    "453.1deffb67.chunk.js.map": "/CineMatch-AI/static/js/453.1deffb67.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.d5626552.js"
+  ]
+}
